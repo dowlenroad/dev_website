@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dowlen Road Church of Christ | Beaumont, TX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+    <button class="burger" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-drop"><a href="about.html">About Us</a>
+        <ul class="drop">
+          <li><a href="about.html#elders">Our Elders</a></li>
+          <li><a href="about.html#deacons">Our Deacons</a></li>
+          <li><a href="about.html#preacher">Our Preachers</a></li>
+          <li><a href="about.html#members">Meet Our Members</a></li>
+        </ul>
+      </li>
+      <li><a href="theme.html">2027 Theme</a></li>
+      <li class="has-drop"><a href="study.html">Study</a>
+        <ul class="drop">
+          <li><a href="study.html#book">Book Studies</a></li>
+          <li><a href="study.html#topical">Topical Studies</a></li>
+          <li><a href="study.html#files">Study Files</a></li>
+        </ul>
+      </li>
+      <li class="has-drop"><a href="videos.html">Videos</a>
+        <ul class="drop">
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="videos.html#classes">Bible Classes</a></li>
+          <li><a href="videos.html#series">Sermon Series</a></li>
+          <li><a href="videos.html#web">Web Series</a></li>
+        </ul>
+      </li>
+      <li><a href="calendar.html">Calendar</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener" class="members">🔒 Members</a></li>
+      <li><a href="live.html" class="live">Live</a></li>
+    </ul>
+  </div>
+</header>
+<section class="live-now" id="liveNow" hidden>
+  <div class="container">
+    <div class="live-now-head">
+      <div><span class="live-dot"></span><span class="eyebrow" style="margin:0;color:#ff8a7a">Live now</span>
+      <h2>We're Worshipping Together Right Now</h2><p>Join us from wherever you are.</p></div>
+    </div>
+    <div class="live-now-player" id="liveNowPlayer"></div>
+  </div>
+</section>
+
+
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <span class="eyebrow">You belong here</span>
+    <h1>Welcome to the <span>Dowlen Road</span><br>Church of Christ</h1>
+    <p>A family of believers devoted to studying God's Word, worshipping together, and serving our neighbors. Come as you are, we'd love to meet you.</p>
+    <div class="hero-actions">
+      <a href="#visit" class="btn btn-gold">Worship With Us</a>
+      <a href="sermons.html" class="btn btn-outline">Watch Sermons</a>
+    </div>
+    <form class="search" onsubmit="event.preventDefault();alert('Search coming soon!')" style="display:flex;padding:0;box-shadow:none;background:rgba(255,255,255,.12)">
+      <input type="text" placeholder="Search sermons, studies, articles…" aria-label="Search">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Plan your visit</span>
+      <h2>Let Us Know You're Coming!</h2>
+      <p>We'll save you a seat and have someone ready to greet you at the door.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="panel">
+        <h2>When We Meet</h2>
+        <ul class="times">
+          <li><strong>Sunday Bible Study</strong><span>9:30 AM</span></li>
+          <li><strong>Sunday Morning Worship</strong><span>10:30 AM</span></li>
+          <li><strong>Sunday Evening Worship</strong><span>5:00 PM</span></li>
+          <li><strong>Wednesday Bible Study</strong><span>7:00 PM</span></li>
+        </ul>
+        <a href="#visitor" class="btn btn-navy" style="margin-top:1.2rem">I'm Planning a Visit</a>
+      </div>
+      <div class="panel">
+        <h2>Where We Meet</h2>
+        <p><strong>3060 Dowlen Road</strong><br>Beaumont, TX 77706</p>
+        <div class="map" role="img" aria-label="Map placeholder"></div>
+        <a href="https://www.google.com/maps/search/?api=1&query=3060+Dowlen+Rd+Beaumont+TX+77706" target="_blank" rel="noopener" class="link">Get Directions →</a>
+        <div class="note">Can't make it in person? Every service is streamed live right here on our website. <a href="live.html" class="link">Watch live</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="question">
+  <div class="container">
+    <div>
+      <h2>Have a Question? Get a Quick Answer!</h2>
+      <p>Ask us anything about the Bible, our church, or faith. We'll respond personally.</p>
+    </div>
+    <a href="contact.html#question" class="btn btn-gold">Ask a Question</a>
+  </div>
+</section>
+
+<section id="resources">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Grow in the Word</span>
+      <h2>Resources for Every Week</h2>
+      <p>Sermons, classes, and studies to help you dig deeper, anytime and anywhere.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="card-top c1">🎙️</div><div class="card-body"><h3>Sermons</h3><p>Catch up on recent lessons from the pulpit or revisit a favorite.</p><a href="sermons.html" class="link">Watch Now</a></div></article>
+      <article class="card"><div class="card-top c2">📖</div><div class="card-body"><h3>Bible Classes</h3><p>Verse-by-verse classes for every age, recorded each week.</p><a href="videos.html#classes" class="link">Watch Now</a></div></article>
+      <article class="card"><div class="card-top c3">📚</div><div class="card-body"><h3>Study Resources</h3><p>Book and topical studies, outlines, and downloadable files.</p><a href="study.html" class="link">Read Now</a></div></article>
+      <article class="card"><div class="card-top c4">📅</div><div class="card-body"><h3>Events</h3><p>Gospel meetings, VBS, and more on our calendar.</p><a href="calendar.html" class="link">View Calendar</a></div></article>
+      <article class="card"><div class="card-top c5">🎬</div><div class="card-body"><h3>Web Series</h3><p>Short videos that tackle real questions about faith and life.</p><a href="videos.html#web" class="link">Watch Now</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="guide">
+  <div class="container guide-grid">
+    <div>
+      <span class="eyebrow">New to the Bible?</span>
+      <h2>Looking to Start Your Walk with God?</h2>
+      <p style="color:var(--muted);margin-bottom:1.6rem">Starting can feel overwhelming. We put together a simple guide to help you take the first steps with confidence.</p>
+      <a href="study.html#start" class="btn btn-navy">View Our Help Guide</a>
+    </div>
+    <div class="faq">
+      <details open><summary>Which Bible translation should I read?</summary><p>Choose one that's accurate and easy for you to understand. Many beginners like the ESV, NASB, or NKJV. We're happy to give you a free copy.</p></details>
+      <details><summary>Where should I start reading?</summary><p>The Gospel of John is a wonderful starting point. It introduces who Jesus is and why He came.</p></details>
+      <details><summary>Can someone study with me?</summary><p>Absolutely. Our members would love to sit down with you for a one-on-one study at a time that works for you.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="theme" id="theme">
+  <div class="container">
+    <div class="year">2027</div>
+    <h2>With All Your Heart</h2>
+    <blockquote>"And thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind, and with all thy strength."<cite>Mark 12:30 (KJV)</cite></blockquote>
+    <a href="theme.html" class="btn btn-navy">Learn More</a>
+  </div>
+</section>
+
+<section id="visitor">
+  <div class="container form-wrap">
+    <div class="section-head">
+      <span class="eyebrow">First time?</span>
+      <h2>We'd Love to Meet You</h2>
+      <p>Tell us a little about yourself and when you're planning to visit.</p>
+    </div>
+    <form id="visitForm" data-thanks="thanks">
+      <div><label for="fn">First Name</label><input id="fn" required></div>
+      <div><label for="ln">Last Name</label><input id="ln" required></div>
+      <div class="full"><label for="em">Email</label><input id="em" type="email" required></div>
+      <div><label for="dt">Planned Visit Date</label><input id="dt" type="date"></div>
+      <div><label for="gu">Bringing anyone?</label>
+        <select id="gu"><option>Just me</option><option>Spouse / partner</option><option>Family with kids</option><option>Friends</option></select></div>
+      <div class="full"><label for="msg">Questions or prayer requests (optional)</label><textarea id="msg" rows="4"></textarea></div>
+      <div class="full"><button class="btn btn-gold" type="submit" style="width:100%">Submit</button></div>
+    </form>
+    <div class="thanks" id="thanks"><h3>Thank you! 🙏</h3><p>We're excited to see you. Someone will be in touch soon.</p></div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a href="index.html" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+      <p style="margin-top:1rem">3060 Dowlen Road<br>Beaumont, TX 77706<br>(409) 866-1996<br>info@yourchurch.org (update)</p>
+    </div>
+    <div><h4>Church</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="theme.html">2027 Theme</a></li><li><a href="calendar.html">Calendar &amp; Events</a></li><li><a href="live.html">Live-Stream</a></li></ul></div>
+    <div><h4>Study</h4><ul><li><a href="sermons.html">Sermons</a></li><li><a href="videos.html#classes">Bible Classes</a></li><li><a href="study.html#topical">Topical Studies</a></li><li><a href="study.html#book">Book Studies</a></li><li><a href="study.html#files">Study Files</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="contact.html#question">Ask a Question</a></li><li><a href="contact.html#prayer">Prayer Requests</a></li><li><a href="contact.html#visit">Plan a Visit</a></li><li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener">Members Login</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom">© <span id="yr"></span> Dowlen Road Church of Christ. All rights reserved.</div>
+</footer>
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+  document.querySelectorAll('form[data-thanks]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault(); f.style.display = 'none';
+    document.getElementById(f.dataset.thanks).classList.add('show');
+  }));
+
+  // Live window on the home page. Times are Central Time (Beaumont, TX).
+  // day: 0 = Sunday, 3 = Wednesday. start/end are minutes after midnight.
+  const LIVE_WINDOWS = [
+    { day: 0, start:  9 * 60,      end: 12 * 60 + 30 },  // Sunday 9:00 AM – 12:30 PM
+    { day: 0, start: 16 * 60 + 30, end: 18 * 60 + 30 },  // Sunday 4:30 PM – 6:30 PM
+    { day: 3, start: 18 * 60 + 30, end: 20 * 60 + 30 },  // Wednesday 6:30 PM – 8:30 PM
+  ];
+  const LIVE_SRC = 'https://player.restream.io/?token=1d85e3984d3e4a2fa7e454784c188757';
+  function centralNow() {
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+    const get = t => parts.find(x => x.type === t).value;
+    return { day: ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday')), mins: (+get('hour')) * 60 + (+get('minute')) };
+  }
+  function updateLiveWindow() {
+    const box = document.getElementById('liveNow'), player = document.getElementById('liveNowPlayer');
+    const forced = /[?&]live=1/.test(location.search);  // add ?live=1 to the address to preview it anytime
+    const { day, mins } = centralNow();
+    const on = forced || LIVE_WINDOWS.some(w => w.day === day && mins >= w.start && mins < w.end);
+    if (on && box.hidden) {
+      player.innerHTML = '<iframe src="' + LIVE_SRC + '" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Live stream"></iframe>';
+      box.hidden = false;
+    } else if (!on && !box.hidden) {
+      box.hidden = true; player.innerHTML = '';
+    }
+  }
+  updateLiveWindow(); setInterval(updateLiveWindow, 30000);
+</script>
+</body>
+</html>
