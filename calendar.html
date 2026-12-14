@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calendar | Dowlen Road Church of Christ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+    <button class="burger" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-drop"><a href="about.html">About Us</a>
+        <ul class="drop">
+          <li><a href="about.html#elders">Our Elders</a></li>
+          <li><a href="about.html#deacons">Our Deacons</a></li>
+          <li><a href="about.html#preacher">Our Preachers</a></li>
+          <li><a href="about.html#members">Meet Our Members</a></li>
+        </ul>
+      </li>
+      <li><a href="theme.html">2027 Theme</a></li>
+      <li class="has-drop"><a href="study.html">Study</a>
+        <ul class="drop">
+          <li><a href="study.html#book">Book Studies</a></li>
+          <li><a href="study.html#topical">Topical Studies</a></li>
+          <li><a href="study.html#files">Study Files</a></li>
+        </ul>
+      </li>
+      <li class="has-drop"><a href="videos.html">Videos</a>
+        <ul class="drop">
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="videos.html#classes">Bible Classes</a></li>
+          <li><a href="videos.html#series">Sermon Series</a></li>
+          <li><a href="videos.html#web">Web Series</a></li>
+        </ul>
+      </li>
+      <li><a href="calendar.html">Calendar</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener" class="members">🔒 Members</a></li>
+      <li><a href="live.html" class="live">Live</a></li>
+    </ul>
+  </div>
+</header>
+<div class="page-hero short">
+  <div class="container">
+    <span class="eyebrow">Calendar</span>
+    <h1>Calendar &amp; Events</h1>
+    <p>Regular services and upcoming events at Dowlen Road.</p>
+  </div>
+</div>
+<section>
+  <div class="container">
+    <div class="grid2" style="grid-template-columns:2fr 1fr;align-items:start">
+      <div>
+        <div class="cal-head">
+          <h2 id="calTitle"></h2>
+          <div class="cal-nav"><button id="prev" aria-label="Previous month">‹</button> <button id="next" aria-label="Next month">›</button></div>
+        </div>
+        <div class="cal" id="cal"></div>
+      </div>
+      <div>
+        <div class="panel" style="padding:1.8rem">
+          <h2 style="font-size:1.5rem">Weekly Schedule</h2>
+          <ul class="times">
+            <li><strong>Sun · Bible Study</strong><span>9:30 AM</span></li>
+            <li><strong>Sun · Morning Worship</strong><span>10:30 AM</span></li>
+            <li><strong>Sun · Evening Worship</strong><span>5:00 PM</span></li>
+            <li><strong>Wed · Bible Study</strong><span>7:00 PM</span></li>
+          </ul>
+        </div>
+        <div class="panel" style="padding:1.8rem;margin-top:1.4rem">
+          <h2 style="font-size:1.5rem">Upcoming Events</h2>
+          <ul class="list" id="upcoming" style="margin-top:.8rem"></ul>
+        </div>
+      </div>
+    </div>
+    <div class="placeholder-note" style="margin-top:2rem">✏️ The events marked "sample" are placeholders. Send us your real events and dates and we'll add them.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a href="index.html" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+      <p style="margin-top:1rem">3060 Dowlen Road<br>Beaumont, TX 77706<br>(409) 866-1996<br>info@yourchurch.org (update)</p>
+    </div>
+    <div><h4>Church</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="theme.html">2027 Theme</a></li><li><a href="calendar.html">Calendar &amp; Events</a></li><li><a href="live.html">Live-Stream</a></li></ul></div>
+    <div><h4>Study</h4><ul><li><a href="sermons.html">Sermons</a></li><li><a href="videos.html#classes">Bible Classes</a></li><li><a href="study.html#topical">Topical Studies</a></li><li><a href="study.html#book">Book Studies</a></li><li><a href="study.html#files">Study Files</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="contact.html#question">Ask a Question</a></li><li><a href="contact.html#prayer">Prayer Requests</a></li><li><a href="contact.html#visit">Plan a Visit</a></li><li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener">Members Login</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom">© <span id="yr"></span> Dowlen Road Church of Christ. All rights reserved.</div>
+</footer>
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+  document.querySelectorAll('form[data-thanks]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault(); f.style.display = 'none';
+    document.getElementById(f.dataset.thanks).classList.add('show');
+  }));
+
+  // Special events: edit this list. Dates are YYYY-MM-DD.
+  const EVENTS = [
+    { date: '2026-12-24', title: 'Christmas Eve Devotional (sample)' },
+    { date: '2027-01-03', title: '2027 Theme Kickoff (sample)' },
+    { date: '2027-04-11', title: 'Gospel Meeting (sample)' },
+    { date: '2027-06-14', title: 'Vacation Bible School (sample)' },
+  ];
+  const WEEKLY = { 0: ['9:30 Bible Study', '10:30 Worship', '5:00 Evening Worship'], 3: ['7:00 Bible Study'] };
+  const pad = n => String(n).padStart(2, '0');
+  const key = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  let view = new Date(); view.setDate(1);
+
+  function draw() {
+    const cal = document.getElementById('cal');
+    document.getElementById('calTitle').textContent = view.toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+    cal.innerHTML = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].map(d => `<div class="dow">${d}</div>`).join('');
+    const start = new Date(view); start.setDate(1 - view.getDay());
+    const today = key(new Date());
+    for (let i = 0; i < 42; i++) {
+      const d = new Date(start); d.setDate(start.getDate() + i);
+      if (i >= 35 && d.getMonth() !== view.getMonth()) break;
+      const evs = (WEEKLY[d.getDay()] || []).map(t => `<span class="ev">${t}</span>`).join('')
+        + EVENTS.filter(e => e.date === key(d)).map(e => `<span class="ev special">${e.title}</span>`).join('');
+      cal.insertAdjacentHTML('beforeend',
+        `<div class="day${d.getMonth() !== view.getMonth() ? ' out' : ''}${key(d) === today ? ' today' : ''}"><div class="num">${d.getDate()}</div>${evs}</div>`);
+    }
+  }
+  document.getElementById('prev').onclick = () => { view.setMonth(view.getMonth() - 1); draw(); };
+  document.getElementById('next').onclick = () => { view.setMonth(view.getMonth() + 1); draw(); };
+  draw();
+
+  const todayKey = key(new Date());
+  const up = EVENTS.filter(e => e.date >= todayKey).slice(0, 5);
+  document.getElementById('upcoming').innerHTML = up.length ? up.map(e => {
+    const d = new Date(e.date + 'T12:00:00');
+    return `<li><div><strong>${e.title}</strong><small>${d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' })}</small></div></li>`;
+  }).join('') : '<li>No special events scheduled right now.</li>';
+</script>
+</body>
+</html>
