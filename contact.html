@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Dowlen Road Church of Christ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+    <button class="burger" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-drop"><a href="about.html">About Us</a>
+        <ul class="drop">
+          <li><a href="about.html#elders">Our Elders</a></li>
+          <li><a href="about.html#deacons">Our Deacons</a></li>
+          <li><a href="about.html#preacher">Our Preachers</a></li>
+          <li><a href="about.html#members">Meet Our Members</a></li>
+        </ul>
+      </li>
+      <li><a href="theme.html">2027 Theme</a></li>
+      <li class="has-drop"><a href="study.html">Study</a>
+        <ul class="drop">
+          <li><a href="study.html#book">Book Studies</a></li>
+          <li><a href="study.html#topical">Topical Studies</a></li>
+          <li><a href="study.html#files">Study Files</a></li>
+        </ul>
+      </li>
+      <li class="has-drop"><a href="videos.html">Videos</a>
+        <ul class="drop">
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="videos.html#classes">Bible Classes</a></li>
+          <li><a href="videos.html#series">Sermon Series</a></li>
+          <li><a href="videos.html#web">Web Series</a></li>
+        </ul>
+      </li>
+      <li><a href="calendar.html">Calendar</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener" class="members">🔒 Members</a></li>
+      <li><a href="live.html" class="live">Live</a></li>
+    </ul>
+  </div>
+</header>
+<div class="page-hero short">
+  <div class="container">
+    <span class="eyebrow">Contact Us</span>
+    <h1>We'd Love to Hear from You</h1>
+    <p>Plan a visit, ask a Bible question, or share a prayer request.</p>
+  </div>
+</div>
+<section>
+  <div class="container grid2" style="align-items:stretch">
+    <div class="panel">
+      <h2>Get in Touch</h2>
+      <ul class="info-list">
+        <li><span class="ic">📍</span><div><strong>Address</strong><br>3060 Dowlen Road<br>Beaumont, TX 77706<br><a class="link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=3060+Dowlen+Rd+Beaumont+TX+77706">Get Directions →</a></div></li>
+        <li><span class="ic">📞</span><div><strong>Phone</strong><br><a href="tel:+14098661996">(409) 866-1996</a></div></li>
+        <li><span class="ic">✉️</span><div><strong>Email</strong><br>info@yourchurch.org (update)</div></li>
+        <li><span class="ic">🕘</span><div><strong>Services</strong><br>Sun 9:30 AM Bible Study · 10:30 AM Worship · 5:00 PM Evening Worship<br>Wed 7:00 PM Bible Study</div></li>
+      </ul>
+    </div>
+    <div class="panel" style="padding:0;overflow:hidden;min-height:380px">
+      <iframe class="mapframe" title="Map to Dowlen Road Church of Christ" loading="lazy" src="https://www.google.com/maps?q=3060+Dowlen+Rd,+Beaumont,+TX+77706&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="forms">
+  <div class="container form-wrap">
+    <div class="tabs">
+      <button data-tab="visit" class="on">Plan a Visit</button>
+      <button data-tab="question">Ask a Question</button>
+      <button data-tab="prayer">Prayer Request</button>
+    </div>
+    <div class="pane on anchor" id="visit">
+      <form data-thanks="visit-thanks"><div><label>First Name</label><input required></div><div><label>Last Name</label><input required></div><div class="full"><label>Email</label><input type="email" required></div><div><label>Planned Visit Date</label><input type="date"></div><div><label>Bringing anyone?</label><select><option>Just me</option><option>Spouse / partner</option><option>Family with kids</option><option>Friends</option></select></div><div class="full"><label>Anything we should know?</label><textarea rows="3"></textarea></div><div class="full"><button class="btn btn-gold" type="submit" style="width:100%">Let Us Know You're Coming</button></div></form><div class="thanks" id="visit-thanks"><h3>Thank you! 🙏</h3><p>We received your message and will be in touch soon.</p></div>
+    </div>
+    <div class="pane anchor" id="question">
+      <form data-thanks="question-thanks"><div><label>First Name</label><input required></div><div><label>Last Name</label><input required></div><div class="full"><label>Email</label><input type="email" required></div><div class="full"><label>Your Question</label><textarea rows="5" required placeholder="Ask about the Bible, our church, or faith…"></textarea></div><div class="full"><button class="btn btn-gold" type="submit" style="width:100%">Send My Question</button></div></form><div class="thanks" id="question-thanks"><h3>Thank you! 🙏</h3><p>We received your message and will be in touch soon.</p></div>
+    </div>
+    <div class="pane anchor" id="prayer">
+      <form data-thanks="prayer-thanks"><div><label>First Name</label><input required></div><div><label>Last Name</label><input required></div><div class="full"><label>Email</label><input type="email" required></div><div class="full"><label>Prayer Request</label><textarea rows="5" required></textarea></div><div class="full"><label>Who may see this?</label><select><option>Elders only</option><option>Share with the congregation</option></select></div><div class="full"><button class="btn btn-gold" type="submit" style="width:100%">Submit Prayer Request</button></div></form><div class="thanks" id="prayer-thanks"><h3>Thank you! 🙏</h3><p>We received your message and will be in touch soon.</p></div>
+    </div>
+    <p style="text-align:center;color:var(--muted);font-size:.9rem;margin-top:1rem">These forms need to be connected to an email or form service before messages are delivered.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a href="index.html" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+      <p style="margin-top:1rem">3060 Dowlen Road<br>Beaumont, TX 77706<br>(409) 866-1996<br>info@yourchurch.org (update)</p>
+    </div>
+    <div><h4>Church</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="theme.html">2027 Theme</a></li><li><a href="calendar.html">Calendar &amp; Events</a></li><li><a href="live.html">Live-Stream</a></li></ul></div>
+    <div><h4>Study</h4><ul><li><a href="sermons.html">Sermons</a></li><li><a href="videos.html#classes">Bible Classes</a></li><li><a href="study.html#topical">Topical Studies</a></li><li><a href="study.html#book">Book Studies</a></li><li><a href="study.html#files">Study Files</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="contact.html#question">Ask a Question</a></li><li><a href="contact.html#prayer">Prayer Requests</a></li><li><a href="contact.html#visit">Plan a Visit</a></li><li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener">Members Login</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom">© <span id="yr"></span> Dowlen Road Church of Christ. All rights reserved.</div>
+</footer>
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+  document.querySelectorAll('form[data-thanks]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault(); f.style.display = 'none';
+    document.getElementById(f.dataset.thanks).classList.add('show');
+  }));
+
+  function showTab(id) {
+    if (!document.getElementById(id)) return;
+    document.querySelectorAll('.pane').forEach(p => p.classList.toggle('on', p.id === id));
+    document.querySelectorAll('.tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === id));
+  }
+  document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+  const h = location.hash.slice(1);
+  if (h) { showTab(h); document.getElementById('forms').scrollIntoView(); }
+  window.addEventListener('hashchange', () => { showTab(location.hash.slice(1)); document.getElementById('forms').scrollIntoView({behavior:'smooth'}); });
+</script>
+</body>
+</html>
