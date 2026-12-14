@@ -31,7 +31,6 @@
       <li class="has-drop"><a href="videos.html">Videos</a>
         <ul class="drop">
           <li><a href="sermons.html">Sermons</a></li>
-          <li><a href="videos.html#classes">Bible Classes</a></li>
           <li><a href="videos.html#series">Sermon Series</a></li>
           <li><a href="videos.html#web">Web Series</a></li>
         </ul>
@@ -47,9 +46,9 @@
   <div class="container">
     <span class="eyebrow">Videos</span>
     <h1>Watch &amp; Learn</h1>
-    <p>Sermons, Bible classes, sermon series and our web series, all in one place.</p>
+    <p>Sermons, sermon series and our web series, all in one place.</p>
   </div>
-</div><nav class="subnav"><div class="container"><a href="#sermons">Sermons</a><a href="#classes">Bible Classes</a><a href="#series">Sermon Series</a><a href="#web">Web Series</a></div></nav>
+</div><nav class="subnav"><div class="container"><a href="#sermons">Sermons</a><a href="#series">Sermon Series</a><a href="#web">Web Series</a></div></nav>
 <section class="anchor" id="sermons">
   <div class="container">
     <div class="question" style="border-radius:var(--radius);padding:2.6rem">
@@ -61,15 +60,7 @@
   </div>
 </section>
 
-<section class="alt anchor" id="classes">
-  <div class="container">
-    <div class="section-head"><span class="eyebrow">Sundays 9:30 · Wednesdays 7:00</span><h2>Bible Classes</h2><p>Recorded adult classes so you can keep up or catch up anytime.</p></div>
-    <div class="placeholder-note">✏️ Placeholder: send a Vimeo showcase link for your Bible classes and we'll embed it here, just like the sermons page.</div>
-    <div class="grid3"><div class="box"><div class="vid-ph">▶</div><h3>[Sunday Adult Class]</h3><p>[Current study title and teacher]</p></div><div class="box"><div class="vid-ph">▶</div><h3>[Wednesday Adult Class]</h3><p>[Current study title and teacher]</p></div><div class="box"><div class="vid-ph">▶</div><h3>[Special Class]</h3><p>[Title and teacher]</p></div></div>
-  </div>
-</section>
-
-<section class="anchor" id="series">
+<section class="alt anchor" id="series">
   <div class="container">
     <div class="section-head"><span class="eyebrow">Multi-week</span><h2>Sermon Series</h2><p>Lessons grouped by series so you can watch from start to finish.</p></div>
     <div class="placeholder-note">✏️ Placeholder series: each one can link to its own Vimeo showcase.</div>
@@ -77,15 +68,16 @@
   </div>
 </section>
 
-<section class="alt anchor" id="web">
+<section class="anchor" id="web">
   <div class="container">
     <div class="section-head"><span class="eyebrow">Short videos</span><h2>Web Series</h2><p>Quick, practical videos on real questions about faith and life.</p></div>
-    <div class="box" style="max-width:760px;margin:auto;text-align:center;padding:2.6rem">
-      <div class="icon" style="font-size:3rem">▶️</div>
-      <h3 style="font-size:1.6rem">Watch Our Shorts on YouTube</h3>
-      <p style="margin-bottom:1.4rem">Bite-sized lessons and encouragement, posted to our YouTube channel.</p>
-      <a href="https://www.youtube.com/@DowlenRoadChurchofChrist/shorts" target="_blank" rel="noopener" class="btn btn-gold">Watch the Web Series</a>
-    </div>
+    <style>
+      .shorts{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem}
+      .short{flex:0 1 300px;aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;background:#000;box-shadow:var(--shadow)}
+      .short iframe,.short > div{width:100%;height:100%;border:0;display:block}
+    </style>
+    <div class="shorts" id="shorts"><div class="short"><div id="short0"></div></div><div class="short"><div id="short1"></div></div><div class="short"><div id="short2"></div></div></div>
+    <div style="text-align:center;margin-top:2.2rem"><a href="https://www.youtube.com/@DowlenRoadChurchofChrist/shorts" target="_blank" rel="noopener" class="btn btn-gold">View More on YouTube</a></div>
   </div>
 </section>
 
@@ -96,7 +88,7 @@
       <p style="margin-top:1rem">3060 Dowlen Road<br>Beaumont, TX 77706<br>(409) 866-1996<br>info@yourchurch.org (update)</p>
     </div>
     <div><h4>Church</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="theme.html">2027 Theme</a></li><li><a href="calendar.html">Calendar &amp; Events</a></li><li><a href="live.html">Live-Stream</a></li></ul></div>
-    <div><h4>Study</h4><ul><li><a href="sermons.html">Sermons</a></li><li><a href="videos.html#classes">Bible Classes</a></li><li><a href="study.html#topical">Topical Studies</a></li><li><a href="study.html#book">Book Studies</a></li><li><a href="study.html#files">Study Files</a></li></ul></div>
+    <div><h4>Study</h4><ul><li><a href="sermons.html">Sermons</a></li><li><a href="study.html#topical">Topical Studies</a></li><li><a href="study.html#book">Book Studies</a></li><li><a href="study.html#files">Study Files</a></li></ul></div>
     <div><h4>Connect</h4><ul><li><a href="contact.html#question">Ask a Question</a></li><li><a href="contact.html#prayer">Prayer Requests</a></li><li><a href="contact.html#visit">Plan a Visit</a></li><li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener">Members Login</a></li></ul></div>
   </div>
   <div class="container foot-bottom">© <span id="yr"></span> Dowlen Road Church of Christ. All rights reserved.</div>
@@ -108,6 +100,23 @@
     e.preventDefault(); f.style.display = 'none';
     document.getElementById(f.dataset.thanks).classList.add('show');
   }));
+
+  // Web Series: the 3 newest Shorts from the channel's automatic Shorts playlist (updates by itself).
+  const SHORTS_LIST = 'UUSH9NBlgUTcYmPOAFy6icWLDg';
+  if (location.protocol === 'file:' || location.href === 'about:srcdoc') {
+    // YouTube players only load on a real website address
+    document.getElementById('shorts').innerHTML = '<p class="empty">The newest web series videos appear here once the site is online.</p>';
+  } else {
+    window.onYouTubeIframeAPIReady = () => {
+      [0, 1, 2].forEach(i => new YT.Player('short' + i, {
+        playerVars: { rel: 0, playsinline: 1 },
+        events: { onReady: e => e.target.cuePlaylist({ listType: 'playlist', list: SHORTS_LIST, index: i }) }
+      }));
+    };
+    const tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    document.head.appendChild(tag);
+  }
 </script>
 </body>
 </html>
