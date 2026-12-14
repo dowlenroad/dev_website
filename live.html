@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live-Stream | Dowlen Road Church of Christ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+    <button class="burger" aria-label="Open menu" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li class="has-drop"><a href="about.html">About Us</a>
+        <ul class="drop">
+          <li><a href="about.html#elders">Our Elders</a></li>
+          <li><a href="about.html#deacons">Our Deacons</a></li>
+          <li><a href="about.html#preacher">Our Preachers</a></li>
+          <li><a href="about.html#members">Meet Our Members</a></li>
+        </ul>
+      </li>
+      <li><a href="theme.html">2027 Theme</a></li>
+      <li class="has-drop"><a href="study.html">Study</a>
+        <ul class="drop">
+          <li><a href="study.html#book">Book Studies</a></li>
+          <li><a href="study.html#topical">Topical Studies</a></li>
+          <li><a href="study.html#files">Study Files</a></li>
+        </ul>
+      </li>
+      <li class="has-drop"><a href="videos.html">Videos</a>
+        <ul class="drop">
+          <li><a href="sermons.html">Sermons</a></li>
+          <li><a href="videos.html#classes">Bible Classes</a></li>
+          <li><a href="videos.html#series">Sermon Series</a></li>
+          <li><a href="videos.html#web">Web Series</a></li>
+        </ul>
+      </li>
+      <li><a href="calendar.html">Calendar</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener" class="members">🔒 Members</a></li>
+      <li><a href="live.html" class="live">Live</a></li>
+    </ul>
+  </div>
+</header>
+<div class="page-hero short">
+  <div class="container">
+    <span class="eyebrow">Live-Stream</span>
+    <h1>Worship with Us Live</h1>
+    <p>Join our services from wherever you are.</p>
+  </div>
+</div>
+<section>
+  <div class="container" style="max-width:980px">
+    <div class="live-box" style="padding:0"><iframe src="https://player.restream.io/?token=1d85e3984d3e4a2fa7e454784c188757" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Dowlen Road Church of Christ live stream"></iframe></div>
+    <div class="question" style="border-radius:var(--radius);padding:1.8rem 2rem;margin-top:1.6rem">
+      <div class="container" style="width:100%">
+        <div><span class="eyebrow" style="margin:0">Next live service</span><h2 id="nextName" style="font-size:1.6rem"></h2><p id="nextWhen"></p></div>
+        <div class="count" style="margin:0"><div><b id="cd">0</b><small>Days</small></div><div><b id="ch">0</b><small>Hours</small></div><div><b id="cm">0</b><small>Min</small></div><div><b id="cs">0</b><small>Sec</small></div></div>
+      </div>
+    </div>
+    
+    <div class="grid3" style="margin-top:1.6rem">
+      <div class="box"><div class="icon">📅</div><h3>Stream Times</h3><p>Sunday 10:30 AM &amp; 5:00 PM, Wednesday 7:00 PM (Central Time).</p></div>
+      <div class="box"><div class="icon">📖</div><h3>Follow Along</h3><p>Have your Bible ready. Scripture readings are shown during the lesson.</p></div>
+      <div class="box"><div class="icon">🙏</div><h3>Need Prayer?</h3><p>Our elders would be glad to pray for you. <a href="contact.html#prayer" class="link">Send a request</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot-grid">
+    <div>
+      <a href="index.html" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">✝</span> Dowlen Road Church of Christ</a>
+      <p style="margin-top:1rem">3060 Dowlen Road<br>Beaumont, TX 77706<br>(409) 866-1996<br>info@yourchurch.org (update)</p>
+    </div>
+    <div><h4>Church</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="theme.html">2027 Theme</a></li><li><a href="calendar.html">Calendar &amp; Events</a></li><li><a href="live.html">Live-Stream</a></li></ul></div>
+    <div><h4>Study</h4><ul><li><a href="sermons.html">Sermons</a></li><li><a href="videos.html#classes">Bible Classes</a></li><li><a href="study.html#topical">Topical Studies</a></li><li><a href="study.html#book">Book Studies</a></li><li><a href="study.html#files">Study Files</a></li></ul></div>
+    <div><h4>Connect</h4><ul><li><a href="contact.html#question">Ask a Question</a></li><li><a href="contact.html#prayer">Prayer Requests</a></li><li><a href="contact.html#visit">Plan a Visit</a></li><li><a href="https://www.drccmembers.com/members/login?r=members" target="_blank" rel="noopener">Members Login</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom">© <span id="yr"></span> Dowlen Road Church of Christ. All rights reserved.</div>
+</footer>
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => document.getElementById('menu').classList.remove('open')));
+  document.querySelectorAll('form[data-thanks]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault(); f.style.display = 'none';
+    document.getElementById(f.dataset.thanks).classList.add('show');
+  }));
+
+  const SERVICES = [ { day: 0, h: 10, m: 30, name: 'Sunday Morning Worship' }, { day: 0, h: 17, m: 0, name: 'Sunday Evening Worship' }, { day: 3, h: 19, m: 0, name: 'Wednesday Bible Study' } ];
+  {
+    // Times are Central Time (Beaumont, TX)
+    const tz = 'America/Chicago';
+    const nowCentral = () => { const s = new Date().toLocaleString('en-US', { timeZone: tz }); return new Date(s); };
+    function next() {
+      const now = nowCentral(); let best = null;
+      for (let add = 0; add < 8; add++) for (const s of SERVICES) {
+        const d = new Date(now); d.setDate(now.getDate() + add); d.setHours(s.h, s.m, 0, 0);
+        if (d.getDay() === s.day && d > now && (!best || d < best.d)) best = { d, s };
+      }
+      return { ...best, now };
+    }
+    function tick() {
+      const { d, s, now } = next();
+      const diff = Math.max(0, d - now) / 1000;
+      document.getElementById('nextName').textContent = s.name;
+      document.getElementById('nextWhen').textContent = d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) + ' at ' + d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) + ' CT';
+      document.getElementById('cd').textContent = Math.floor(diff / 86400);
+      document.getElementById('ch').textContent = Math.floor(diff % 86400 / 3600);
+      document.getElementById('cm').textContent = Math.floor(diff % 3600 / 60);
+      document.getElementById('cs').textContent = Math.floor(diff % 60);
+    }
+    tick(); setInterval(tick, 1000);
+  }
+</script>
+</body>
+</html>
